@@ -12,7 +12,6 @@ _Interactive Power BI dashboard analyzing sales performance, user behavior, cust
 - <a href="#dashboard-pages">Dashboard Pages</a>
 - <a href="#key-features">Key Features</a>
 - <a href="#key-insights">Key Insights</a>
-- <a href="#dashboard-preview">Dashboard Preview</a>
 - <a href="#business-value">Business Value</a>
 - <a href="#project-structure">Project Structure</a>
 - <a href="#how-to-run-this-project">How to Run This Project</a>
